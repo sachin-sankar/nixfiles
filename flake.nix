@@ -37,6 +37,7 @@
       nixosConfigurations.precision = nixpkgs.lib.nixosSystem {
         modules = [
           ./hosts/precision/configuration.nix
+          inputs.home-manager.nixosModules.default
         ];
       };
     };

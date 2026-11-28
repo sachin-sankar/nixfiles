@@ -1,44 +1,8 @@
-{ pkgs, ... }: {
+{ ... }: {
   programs = {
-    nix-ld.enable = true;
-    zoxide.enable = true;
-    lazygit.enable = true;
-    bat.enable = true;
-    starship.enable = true;
     steam.enable = true;
-    nh = {
-      enable = true;
-      flake = "/home/sachin/nixfiles";
-    };
     gamemode.enable = true;
-    dconf.enable = true;
     java.enable = true;
-
-    niri = {
-      enable = true;
-      useNautilus = false;
-    };
-
-    localsend = {
-      enable = true;
-    };
-
-    zsh = {
-      enable = true;
-      enableCompletion = true;
-      autosuggestions.enable = true;
-      syntaxHighlighting.enable = true;
-    };
-
-    neovim = {
-      enable = true;
-      defaultEditor = true;
-    };
-
-    appimage = {
-      enable = true;
-      binfmt = true;
-    };
   };
 
   home-manager.users.sachin.programs = {

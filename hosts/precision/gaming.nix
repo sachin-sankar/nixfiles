@@ -1,7 +1,5 @@
 {
-  config,
   pkgs,
-  lib,
   ...
 }:
 
@@ -27,22 +25,6 @@
     WLR_DRM_DEVICES = "/dev/dri/dgpu:/dev/dri/igpu"; # render on the A1000 first
     NIXOS_OZONE_WL = "1";
   };
-
-  programs.sway = {
-    enable = true;
-    wrapperFeatures.gtk = true;
-    extraOptions = [ "--unsupported-gpu" ];
-  };
-
-  services.greetd = {
-    enable = true;
-    settings.default_session = {
-      command = "${pkgs.tuigreet}/bin/tuigreet --time --cmd sway";
-      user = "greeter";
-    };
-  };
-
-  programs.gamemode.enable = true;
 
   environment.systemPackages = with pkgs; [
     (lutris.override {

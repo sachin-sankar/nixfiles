@@ -51,6 +51,12 @@
   hardware.graphics = {
     enable = true;
     enable32Bit = true;
+    extraPackages = with pkgs; [
+      mesa
+      vulkan-loader
+      libGL
+      libGLU
+    ];
   };
 
   hardware.bluetooth = {
