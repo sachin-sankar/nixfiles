@@ -6,7 +6,6 @@ in
 
 {
   imports = [
-    ./flakes/git.nix
     ./flakes/styling.nix
   ];
 

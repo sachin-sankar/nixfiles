@@ -41,7 +41,6 @@
     qbittorrent
     lutris
     noctalia
-    pass
     proton-vpn
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
     gnome-disk-utility
