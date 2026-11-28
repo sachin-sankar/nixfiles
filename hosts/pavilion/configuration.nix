@@ -13,7 +13,6 @@
 
     ./config/packages/system.nix
     ./config/packages/devtools.nix
-    ./config/security.nix
     ./programs.nix
   ];
 

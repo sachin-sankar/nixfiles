@@ -6,7 +6,7 @@ in
 
 {
   imports = [
-    ./flakes/styling.nix
+    ./styling.nix
   ];
 
   programs.home-manager.enable = true;

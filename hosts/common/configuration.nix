@@ -1,5 +1,9 @@
 { inputs, pkgs, ... }: {
 
+  imports = [
+    ./security.nix
+  ];
+
   networking = {
     networkmanager.enable = true;
     firewall.enable = false;
