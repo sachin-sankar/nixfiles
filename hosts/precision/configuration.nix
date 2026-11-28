@@ -4,14 +4,15 @@
     ../common/configuration.nix
     ../common/programs.nix
     ../common/services.nix
+    ../common/packages.nix
 
     ./services.nix
+    ./packages.nix
     ./hardware-configuration.nix
 
     ./units/netwatch-service.nix
     ./containers.nix
     ./gaming.nix
-    ./packages.nix
   ];
 
   networking.hostName = "precision";

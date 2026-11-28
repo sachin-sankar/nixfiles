@@ -1,17 +1,14 @@
 { pkgs, ... }:
 {
   environment.systemPackages = with pkgs; [
-    neovim
-    git
-    curl
-    wget
+
+    #CLI
     btop-cuda
     nvtopPackages.nvidia
-    lazygit
     jq
     dix
     pnpm
     uv
-    ntfs3g
+    screen
   ];
 }
