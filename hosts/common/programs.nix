@@ -1,4 +1,4 @@
-_: {
+{ pkgs, ... }: {
 
   programs = {
     nix-ld.enable = true;
@@ -72,6 +72,18 @@ _: {
         mgr = {
           show_hidden = true;
         };
+        plugin.prepend_previewers = [
+          {
+            url = "*.md";
+            run = "piper -- CLICOLOR_FORCE=1 glow -w=$w -s=dark \"$1\"";
+          }
+        ];
+      };
+      plugins = {
+        mount = pkgs.yaziPlugins.mount;
+        ouch = pkgs.yaziPlugins.ouch;
+        piper = pkgs.yaziPlugins.piper;
+        wl-clipboard = pkgs.yaziPlugins.wl-clipboard;
       };
       keymap = {
         mgr.prepend_keymap = [
@@ -82,6 +94,21 @@ _: {
             ];
             run = "cd /run/media/sachin";
             desc = "Go to Media Drives";
+          }
+          {
+            on = "M";
+            run = "plugin mount";
+            desc = "Mount manager";
+          }
+          {
+            on = "C";
+            run = "plugin ouch";
+            desc = "Compress selected files";
+          }
+          {
+            on = "<C-y>";
+            run = "plugin wl-clipboard";
+            desc = "Yank file to clipboard";
           }
         ];
       };
