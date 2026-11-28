@@ -9,12 +9,13 @@
     ../common/programs.nix
     ../common/services.nix
 
+    ./services.nix
     ./hardware-configuration.nix
+
     ./config/packages/system.nix
     ./config/packages/devtools.nix
-    ./config/services.nix
-    ./config/programs.nix
     ./config/security.nix
+    ./programs.nix
   ];
 
   networking.hostName = "pavilion";
