@@ -1,5 +1,4 @@
 {
-  inputs,
   ...
 }:
 
@@ -20,10 +19,4 @@
 
   networking.hostName = "pavilion";
 
-  home-manager = {
-    extraSpecialArgs = { inherit inputs; };
-    users = {
-      "sachin" = import ./home.nix;
-    };
-  };
 }

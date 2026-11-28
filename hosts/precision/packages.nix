@@ -7,7 +7,6 @@
     wget
     btop-cuda
     nvtopPackages.nvidia
-    yazi
     lazygit
     jq
     dix

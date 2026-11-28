@@ -1,4 +1,4 @@
-{ pkgs, ... }: {
+{ inputs, pkgs, ... }: {
 
   networking = {
     networkmanager.enable = true;
@@ -82,6 +82,13 @@
       LC_PAPER = "en_IN";
       LC_TELEPHONE = "en_IN";
       LC_TIME = "en_IN";
+    };
+  };
+
+  home-manager = {
+    extraSpecialArgs = { inherit inputs; };
+    users = {
+      "sachin" = import ./home.nix;
     };
   };
 
