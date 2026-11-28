@@ -13,3 +13,7 @@ update-precision:
 switch-infra: switch-pavilion switch-precison
 
 update-infra: update-pavilion update-precision
+
+fix:
+  statix fix .
+  deadnix --edit .

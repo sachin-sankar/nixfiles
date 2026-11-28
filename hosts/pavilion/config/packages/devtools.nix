@@ -42,5 +42,7 @@
     commitizen
     nixpkgs-track
     prek
+    statix
+    deadnix
   ];
 }

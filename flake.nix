@@ -20,7 +20,6 @@
 
   outputs =
     {
-      self,
       nixpkgs,
       dolphin-overlay,
       ...
