@@ -30,7 +30,7 @@
     };
 
     ollama = {
-      enable = true;
+      enable = false;
       package = pkgs.ollama-cuda;
       host = "0.0.0.0";
       port = 11434;
