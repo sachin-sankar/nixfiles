@@ -1,8 +1,4 @@
-{
-  ...
-}:
-
-{
+{...}: {
   imports = [
     ../common/configuration.nix
 
@@ -13,5 +9,4 @@
   ];
 
   networking.hostName = "pavilion";
-
 }

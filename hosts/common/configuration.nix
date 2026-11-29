@@ -1,5 +1,8 @@
-{ inputs, pkgs, ... }: {
-
+{
+  inputs,
+  pkgs,
+  ...
+}: {
   imports = [
     ./packages.nix
     ./programs.nix
@@ -95,7 +98,7 @@
   };
 
   home-manager = {
-    extraSpecialArgs = { inherit inputs; };
+    extraSpecialArgs = {inherit inputs;};
     users = {
       "sachin" = import ./home.nix;
     };

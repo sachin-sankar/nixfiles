@@ -1,6 +1,4 @@
-{ pkgs, ... }:
-
-let
+{pkgs, ...}: let
   check-downloads = pkgs.writeShellApplication {
     name = "check-downloads";
     runtimeInputs = [
@@ -17,9 +15,8 @@ let
       fi
     '';
   };
-in
-{
-  environment.systemPackages = [ check-downloads ];
+in {
+  environment.systemPackages = [check-downloads];
 
   systemd.user.services.check-downloads = {
     description = "Notify if Downloads folder is not empty";
@@ -31,7 +28,7 @@ in
 
   systemd.user.timers.check-downloads = {
     description = "Periodic Downloads folder check";
-    wantedBy = [ "timers.target" ];
+    wantedBy = ["timers.target"];
     timerConfig = {
       OnBootSec = "5min";
       OnUnitActiveSec = "1h";

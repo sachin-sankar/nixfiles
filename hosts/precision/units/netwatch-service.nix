@@ -3,14 +3,13 @@
 #
 # Everything lives in /home/nixlab/netwatch:
 #   netwatch (binary), config.toml, discord.sh, .webhook, wifiAuto.sh
-{ pkgs, ... }:
-{
+{pkgs, ...}: {
   systemd.services.netwatch = {
     description = "netwatch: Wi-Fi watchdog and torrent pauser";
-    wantedBy = [ "multi-user.target" ];
+    wantedBy = ["multi-user.target"];
     # not network-online.target: netwatch exists to cope with being offline
-    wants = [ "NetworkManager.service" ];
-    after = [ "NetworkManager.service" ];
+    wants = ["NetworkManager.service"];
+    after = ["NetworkManager.service"];
 
     # nmcli for Wi-Fi control; bash/coreutils/curl/jq/file for discord.sh;
     # bash also provides the "sh" used to run captive-portal scripts.
@@ -39,7 +38,7 @@
       # /home is visible but read-only, except the netwatch directory,
       # so a log_file inside it still works
       ProtectHome = "read-only";
-      ReadWritePaths = [ "/home/sachin/programs/netwatch" ];
+      ReadWritePaths = ["/home/sachin/programs/netwatch"];
     };
   };
 }

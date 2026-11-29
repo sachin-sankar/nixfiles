@@ -1,7 +1,5 @@
-{ pkgs, ... }:
-{
+{pkgs, ...}: {
   environment.systemPackages = with pkgs; [
-
     #CLI
     btop-cuda
     nvtopPackages.nvidia

@@ -15,29 +15,26 @@
     };
 
     dolphin-overlay.url = "github:MattiDragon/dolphin-overlay";
-
   };
 
-  outputs =
-    {
-      nixpkgs,
-      dolphin-overlay,
-      ...
-    }@inputs:
-    {
-      nixosConfigurations.pavilion = nixpkgs.lib.nixosSystem {
-        specialArgs = { inherit inputs; };
-        modules = [
-          ./hosts/pavilion/configuration.nix
-          inputs.home-manager.nixosModules.default
-          { nixpkgs.overlays = [ dolphin-overlay.overlays.default ]; }
-        ];
-      };
-      nixosConfigurations.precision = nixpkgs.lib.nixosSystem {
-        modules = [
-          ./hosts/precision/configuration.nix
-          inputs.home-manager.nixosModules.default
-        ];
-      };
+  outputs = {
+    nixpkgs,
+    dolphin-overlay,
+    ...
+  } @ inputs: {
+    nixosConfigurations.pavilion = nixpkgs.lib.nixosSystem {
+      specialArgs = {inherit inputs;};
+      modules = [
+        ./hosts/pavilion/configuration.nix
+        inputs.home-manager.nixosModules.default
+        {nixpkgs.overlays = [dolphin-overlay.overlays.default];}
+      ];
     };
+    nixosConfigurations.precision = nixpkgs.lib.nixosSystem {
+      modules = [
+        ./hosts/precision/configuration.nix
+        inputs.home-manager.nixosModules.default
+      ];
+    };
+  };
 }

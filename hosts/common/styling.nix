@@ -1,11 +1,8 @@
-{ pkgs, ... }:
-
-let
+{pkgs, ...}: let
   cursorSize = 22;
   cursorName = "Bibata-Modern-Classic";
   cursorPackage = pkgs.bibata-cursors;
-in
-{
+in {
   home.pointerCursor = {
     enable = true;
     gtk.enable = true;

@@ -1,6 +1,5 @@
-{ pkgs, ... }: {
+{pkgs, ...}: {
   environment.systemPackages = with pkgs; [
-
     #PYTHON
     ty
     ruff
@@ -26,6 +25,7 @@
     statix
     deadnix
     nixd
+    alejandra
 
     #DOCKER
     docker

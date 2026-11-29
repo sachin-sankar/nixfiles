@@ -1,6 +1,4 @@
-{ pkgs, ... }:
-
-{
+{pkgs, ...}: {
   security = {
     pam.services.ly.enableGnomeKeyring = true;
     polkit.enable = true;
@@ -8,7 +6,7 @@
   };
 
   services = {
-    dbus.packages = [ pkgs.gcr_4 ];
+    dbus.packages = [pkgs.gcr_4];
     gnome = {
       gnome-keyring.enable = true;
       gcr-ssh-agent.enable = true;

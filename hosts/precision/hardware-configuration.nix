@@ -6,9 +6,7 @@
   lib,
   modulesPath,
   ...
-}:
-
-{
+}: {
   imports = [
     (modulesPath + "/installer/scan/not-detected.nix")
   ];
@@ -23,11 +21,11 @@
         "sd_mod"
         "rtsx_pci_sdmmc"
       ];
-      kernelModules = [ ];
+      kernelModules = [];
     };
-    kernelParams = [ "consoleblank=60" ];
-    kernelModules = [ "kvm-intel" ];
-    extraModulePackages = [ ];
+    kernelParams = ["consoleblank=60"];
+    kernelModules = ["kvm-intel"];
+    extraModulePackages = [];
     loader = {
       systemd-boot = {
         enable = true;
@@ -41,7 +39,7 @@
   fileSystems."/" = {
     device = "/dev/disk/by-uuid/562231fb-e16c-4eff-8478-366e85def150";
     fsType = "ext4";
-    options = [ "noatime" ]; # fewer writes on the SSD
+    options = ["noatime"]; # fewer writes on the SSD
   };
 
   fileSystems."/boot" = {
@@ -53,13 +51,13 @@
     ];
   };
 
-  swapDevices = [ ];
+  swapDevices = [];
 
   nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
   hardware.cpu.intel.updateMicrocode = lib.mkDefault config.hardware.enableRedistributableFirmware;
 
   # ---------------------------------------------------------------- GPU
-  services.xserver.videoDrivers = [ "nvidia" ];
+  services.xserver.videoDrivers = ["nvidia"];
 
   hardware.enableRedistributableFirmware = true;
   hardware.graphics.enable = true;

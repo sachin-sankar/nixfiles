@@ -1,7 +1,6 @@
-{ pkgs, ... }: {
-  imports = [ ./devtools.nix ];
+{pkgs, ...}: {
+  imports = [./devtools.nix];
   environment.systemPackages = with pkgs; [
-
     # CLI
     kitty
     fzf
@@ -31,6 +30,5 @@
     wl-clipboard
     file
     xwayland-satellite
-
   ];
 }

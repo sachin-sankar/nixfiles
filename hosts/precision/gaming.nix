@@ -1,17 +1,12 @@
-{
-  pkgs,
-  ...
-}:
-
-{
+{pkgs, ...}: {
   hardware.graphics = {
     enable = true;
     enable32Bit = true;
   };
 
-  services.xserver.videoDrivers = [ "nvidia" ]; # loads the driver, also needed for Wayland
+  services.xserver.videoDrivers = ["nvidia"]; # loads the driver, also needed for Wayland
 
-  boot.kernelParams = [ "nvidia-drm.fbdev=1" ];
+  boot.kernelParams = ["nvidia-drm.fbdev=1"];
 
   # Stable colon-free symlinks so sway can be told which GPU to render on.
   # Check PCI addresses with: lspci | grep -E "VGA|3D"

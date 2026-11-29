@@ -1,10 +1,6 @@
-{ config, ... }:
-
-let
+{config, ...}: let
   dotfiles = "${config.home.homeDirectory}/nixfiles/hosts/common/dotfiles";
-in
-
-{
+in {
   imports = [
     ./styling.nix
   ];

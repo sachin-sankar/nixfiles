@@ -1,5 +1,8 @@
-{ pkgs, lib, ... }: {
-
+{
+  pkgs,
+  lib,
+  ...
+}: {
   services = {
     thermald.enable = true;
     omniroute.enable = true;
@@ -41,7 +44,6 @@
         OLLAMA_FLASH_ATTENTION = "1";
       };
     };
-
   };
   systemd.services.qbittorrent.serviceConfig.ProtectHome = lib.mkForce false;
 }
