@@ -2,6 +2,7 @@
 
   imports = [
     ./security.nix
+    ./units/check-downloads.nix
   ];
 
   networking = {
