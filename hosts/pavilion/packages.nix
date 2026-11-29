@@ -13,6 +13,7 @@
     sshfs
     rendercv
     markitdown
+    omniroute
 
     # GUI
     rclone-browser

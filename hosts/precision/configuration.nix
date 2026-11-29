@@ -12,7 +12,6 @@
     ./hardware-configuration.nix
 
     ./units/netwatch-service.nix
-    ./containers.nix
     ./gaming.nix
   ];
 

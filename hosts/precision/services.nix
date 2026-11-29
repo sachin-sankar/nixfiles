@@ -2,6 +2,7 @@
 
   services = {
     thermald.enable = true;
+    omniroute.enable = true;
 
     syncthing = {
       enable = true;
