@@ -67,7 +67,7 @@
           signingkey = "9A94D74DAEBEF6984BD8EEF06DB07F269480470F";
         };
         commit.gpgsign = true;
-        tag.gpgsign = true;
+        tag.gpgsign = false;
       };
     };
 
