@@ -11,6 +11,8 @@
     mat2
     exiftool
     sshfs
+    rendercv
+    markitdown
 
     # GUI
     rclone-browser

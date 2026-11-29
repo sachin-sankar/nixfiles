@@ -65,5 +65,6 @@
     commitizen
     nixpkgs-track
     prek
+    repomix
   ];
 }
