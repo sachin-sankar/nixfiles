@@ -2,13 +2,10 @@
 {
   imports = [
     ../common/configuration.nix
-    ../common/programs.nix
-    ../common/services.nix
-    ../common/packages.nix
 
-    ./services.nix
     ./packages.nix
     ./programs.nix
+    ./services.nix
     ./hardware-configuration.nix
 
     ./units/netwatch-service.nix

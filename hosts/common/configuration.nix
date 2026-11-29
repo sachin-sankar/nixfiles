@@ -1,6 +1,10 @@
 { inputs, pkgs, ... }: {
 
   imports = [
+    ./packages.nix
+    ./programs.nix
+    ./services.nix
+
     ./security.nix
     ./units/check-downloads.nix
   ];
