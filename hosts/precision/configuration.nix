@@ -8,6 +8,7 @@
 
     ./services.nix
     ./packages.nix
+    ./programs.nix
     ./hardware-configuration.nix
 
     ./units/netwatch-service.nix
