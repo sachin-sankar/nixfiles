@@ -44,6 +44,12 @@
       enable = true;
       flake = "/home/sachin/nixfiles";
     };
+
+    devenv = {
+      enable = true;
+      enableZshIntegration = true;
+      enableBashIntegration = true;
+    };
   };
 
   home-manager.users.sachin.programs = {
