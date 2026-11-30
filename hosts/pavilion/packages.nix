@@ -30,11 +30,8 @@
     lutris
     proton-vpn
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
-    kdePackages.dolphin
 
     # LIB
-    kdePackages.ffmpegthumbs
-    kdePackages.kio-extras
     ffmpeg
     openssl
     protontricks

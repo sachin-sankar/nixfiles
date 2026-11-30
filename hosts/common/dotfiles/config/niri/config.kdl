@@ -345,7 +345,7 @@ binds {
 
     Mod+T hotkey-overlay-title="Open a Terminal" { spawn "kitty"; }
     Mod+B hotkey-overlay-title="Open Browser" { spawn "zen-beta"; }
-    Mod+F hotkey-overlay-title="Open File Manager: dolphin" { spawn "dolphin"; }
+    Mod+F hotkey-overlay-title="Open File Manager" { spawn "kitty" "-e" "yazi"; }
     Mod+O { spawn-sh "obsidian %U"; }
     Mod+L { spawn-sh "localsend_app"; }
     Mod+G { spawn "lutris"; }
