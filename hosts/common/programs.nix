@@ -6,6 +6,7 @@
     lazygit.enable = true;
     bat.enable = true;
     starship.enable = true;
+    steam.enable = true;
 
     niri = {
       enable = true;
