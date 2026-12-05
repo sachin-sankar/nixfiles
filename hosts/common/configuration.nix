@@ -10,6 +10,7 @@
 
     ./security.nix
     ./units/check-downloads.nix
+    ./skills.nix
   ];
 
   networking = {

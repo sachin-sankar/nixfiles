@@ -2,6 +2,8 @@
   "$declared": {
     "home-manager": "github:nix-community/home-manager",
     "nixpkgs": "github:NixOS/nixpkgs/nixos-unstable",
+    "obsidian-skills": "github:kepano/obsidian-skills",
+    "ponytail-skills": "github:dietrichgebert/ponytail",
     "zen-browser": "github:0xc000022070/zen-browser-flake"
   },
   "home-manager": {
@@ -20,6 +22,32 @@
     "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
     "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
     "lastModified": 1796087880,
+    "public": true
+  },
+  "obsidian-skills": {
+    "type": "github",
+    "owner": "kepano",
+    "repo": "obsidian-skills",
+    "rev": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
+    "narHash": "sha256-OBqGXILvtpMiwe7ErNVeY71j2FCO2mSwNomu0T+4ngU=",
+    "lastModified": 1795714998,
+    "archive": {
+      "hash": "sha256-UAhDYMVJzcTXHC3N6kRvHiTGYBS3lcwg1Nc4+5WUnYE=",
+      "outHash": "sha256-sEPZPaeJ1gr7/gb7VGxHpyBlXukmS5OI+SeVTgpiP5I="
+    },
+    "public": true
+  },
+  "ponytail-skills": {
+    "type": "github",
+    "owner": "dietrichgebert",
+    "repo": "ponytail",
+    "rev": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+    "narHash": "sha256-5m6JW3U6EMYUg4YVLh7nRRTWGY3shrFQ0wK0bediVFc=",
+    "lastModified": 1795314718,
+    "archive": {
+      "hash": "sha256-aN3WlyqACriHNbcAy20qoBMdV0LBTQndDVJYjB9K9Y0=",
+      "outHash": "sha256-huSy9MOvhMoeWlwKJex1EEx/OPU6faUwy1ckG5II2BY="
+    },
     "public": true
   },
   "zen-browser": {

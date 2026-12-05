@@ -18,5 +18,13 @@ url = "github:0xc000022070/zen-browser-flake"
 [inputs.zen-browser.follows]
 nixpkgs = "nixpkgs"
 
+[inputs.ponytail-skills]
+url = "github:dietrichgebert/ponytail"
+type = "fetch"
+
+[inputs.obsidian-skills]
+url = "github:kepano/obsidian-skills"
+type = "fetch"
+
 [tack]
 recomposable = true
