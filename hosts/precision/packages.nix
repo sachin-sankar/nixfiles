@@ -2,7 +2,7 @@
   environment.systemPackages = with pkgs; [
     #CLI
     btop-cuda
-    nvtopPackages.nvidia
+    nvtop
     jq
     dix
     pnpm
