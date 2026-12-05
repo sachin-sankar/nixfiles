@@ -20,6 +20,7 @@
     jq
     ouch-rar
     tack
+    rom
 
     #GUI
     noctalia
