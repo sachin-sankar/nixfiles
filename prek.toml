@@ -5,5 +5,5 @@
 [[repos]]
 repo = "local"
 hooks = [
-    { id = "alejandra", name = "alejandra", entry = "alejandra", language = "system", files = '\.nix$' },
+    { id = "alejandra", name = "alejandra", entry = "alejandra", language = "system", files = '\.nix$', exclude = '^\.tack/'},
 ]
