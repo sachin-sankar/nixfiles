@@ -19,6 +19,7 @@
     glow
     jq
     ouch-rar
+    tack
 
     #GUI
     noctalia

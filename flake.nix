@@ -1,21 +1,12 @@
 {
   description = "Nixos config flake";
 
-  inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
-
-    home-manager = {
-      url = "github:nix-community/home-manager";
-      inputs.nixpkgs.follows = "nixpkgs";
+  outputs = {...} @ args: let
+    inputs = (import ./.tack) {
+      overrides = args.tackOverrides or {};
     };
-
-    zen-browser = {
-      url = "github:0xc000022070/zen-browser-flake";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-  };
-
-  outputs = {nixpkgs, ...} @ inputs: {
+    inherit (inputs) nixpkgs;
+  in {
     nixosConfigurations.pavilion = nixpkgs.lib.nixosSystem {
       specialArgs = {inherit inputs;};
       modules = [
@@ -23,7 +14,9 @@
         inputs.home-manager.nixosModules.default
       ];
     };
+
     nixosConfigurations.precision = nixpkgs.lib.nixosSystem {
+      specialArgs = {inherit inputs;};
       modules = [
         ./hosts/precision/configuration.nix
         inputs.home-manager.nixosModules.default

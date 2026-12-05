@@ -1,0 +1,22 @@
+[all_follow]
+home-manager = "home-manager"
+
+[inputs]
+
+[inputs.nixpkgs]
+url = "github:NixOS/nixpkgs/nixos-unstable"
+
+[inputs.home-manager]
+url = "github:nix-community/home-manager"
+
+[inputs.home-manager.follows]
+nixpkgs = "nixpkgs"
+
+[inputs.zen-browser]
+url = "github:0xc000022070/zen-browser-flake"
+
+[inputs.zen-browser.follows]
+nixpkgs = "nixpkgs"
+
+[tack]
+recomposable = true

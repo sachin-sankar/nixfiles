@@ -1,19 +1,16 @@
+update-inputs:
+  tack update
+
 switch-pavilion:
   nh os switch -H pavilion
 
-switch-precison:
+switch-precision:
   nh os switch -H precision --build-host precision --target-host precision
 
-update-pavilion:
-  nh os switch -H pavilion -u --refresh
+update-pavilion: update-inputs switch-pavilion
 
-update-precision:
-  nh os switch -H precision --build-host precision --target-host precision -u --refresh
+update-precision: update-inputs switch-precision
 
-switch-infra: switch-pavilion switch-precison
+switch-infra: switch-pavilion switch-precision
 
-update-infra: update-pavilion update-precision
-
-fix:
-  statix fix .
-  deadnix --edit .
+update-infra: update-inputs switch-pavilion switch-precision
