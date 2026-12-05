@@ -30,6 +30,7 @@
     lutris
     proton-vpn
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
+    (pkgs.callPackage ../../pkgs/limusic.nix {})
 
     # LIB
     ffmpeg
