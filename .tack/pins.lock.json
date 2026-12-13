@@ -10,18 +10,18 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "home-manager",
-    "rev": "40c962e04f1b4b9cc9d3c2cbffd353671569e064",
-    "narHash": "sha256-VjVgiw06w0p7noFCoSdJb61D+RtM8mHN+z3WCBzjlGA=",
-    "lastModified": 1796442876,
+    "rev": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
+    "narHash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY=",
+    "lastModified": 1796790674,
     "public": true
   },
   "nixpkgs": {
     "type": "github",
     "owner": "NixOS",
     "repo": "nixpkgs",
-    "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-    "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
-    "lastModified": 1796087880,
+    "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+    "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
+    "lastModified": 1796541329,
     "public": true
   },
   "obsidian-skills": {
@@ -41,12 +41,12 @@
     "type": "github",
     "owner": "dietrichgebert",
     "repo": "ponytail",
-    "rev": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
-    "narHash": "sha256-5m6JW3U6EMYUg4YVLh7nRRTWGY3shrFQ0wK0bediVFc=",
-    "lastModified": 1795314718,
+    "rev": "2f9ecb8af28c4a9382bf2004710a1b1078dc1ffb",
+    "narHash": "sha256-OZ4Crehkk3etX2KbZqoTgdqswieea5kQxft+ybnOsGo=",
+    "lastModified": 1796917172,
     "archive": {
-      "hash": "sha256-aN3WlyqACriHNbcAy20qoBMdV0LBTQndDVJYjB9K9Y0=",
-      "outHash": "sha256-huSy9MOvhMoeWlwKJex1EEx/OPU6faUwy1ckG5II2BY="
+      "hash": "sha256-vIiFv4Dnuu82ErRWXR8OIRN1LhUBjxmPkQ9jSWO2OSw=",
+      "outHash": "sha256-MCijS/qwdNf+D0FFKwKb6D8sAA9pOJml83m2GXa2Fko="
     },
     "public": true
   },
@@ -54,9 +54,9 @@
     "type": "github",
     "owner": "0xc000022070",
     "repo": "zen-browser-flake",
-    "rev": "7d5b10c853b2c3e9ee06e9fcaa3ba60a4941b8e3",
-    "narHash": "sha256-u4K3BfcUDKU9kZ8fL6lgEj3YVIqy2uNmM6fTtTcSadI=",
-    "lastModified": 1796479291,
+    "rev": "5232fa8576de46590d681a7ade3e4c9140b7b136",
+    "narHash": "sha256-gynJGCs4lnjbCPnFVV9POZAI87OgrDElg3rI4C6H7zg=",
+    "lastModified": 1796912604,
     "public": true
   }
 }

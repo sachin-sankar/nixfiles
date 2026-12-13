@@ -23,7 +23,6 @@
     bulky
     jellyfin-mpv-shim
     losslesscut
-    mpv
     nomacs
     obsidian
     qbittorrent

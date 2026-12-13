@@ -25,6 +25,7 @@
     #GUI
     noctalia
     gnome-disk-utility
+    mpv
 
     #LIB
     ntfs3g
