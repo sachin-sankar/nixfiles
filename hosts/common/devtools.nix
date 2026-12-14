@@ -1,5 +1,7 @@
 {pkgs, ...}: {
   environment.systemPackages = with pkgs; [
+    gcc
+
     #PYTHON
     ty
     ruff
